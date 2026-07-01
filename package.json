@@ -1,0 +1,17 @@
+{
+  "name": "linden-library",
+  "version": "0.1.0",
+  "description": "椴树社区图书角：借书还书、逾期罚款和月底报表的小工具",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "linden": "cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
