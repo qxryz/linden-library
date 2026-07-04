@@ -1,0 +1,239 @@
+{
+  "name": "椴树社区图书角",
+  "books": [
+    {
+      "id": "b001",
+      "title": "小王子",
+      "author": "圣埃克苏佩里",
+      "tags": [
+        "童书",
+        "经典"
+      ]
+    },
+    {
+      "id": "b002",
+      "title": "城南旧事",
+      "author": "林海音",
+      "tags": [
+        "散文"
+      ]
+    },
+    {
+      "id": "b003",
+      "title": "三体",
+      "author": "刘慈欣",
+      "tags": [
+        "科幻"
+      ]
+    },
+    {
+      "id": "b004",
+      "title": "活着",
+      "author": "余华",
+      "tags": [
+        "小说"
+      ]
+    },
+    {
+      "id": "b005",
+      "title": "哈利·波特与魔法石",
+      "author": "J.K. 罗琳",
+      "tags": [
+        "童书",
+        "奇幻"
+      ]
+    },
+    {
+      "id": "b006",
+      "title": "C++ Primer 中文版",
+      "author": "Stanley B. Lippman",
+      "tags": [
+        "编程"
+      ]
+    },
+    {
+      "id": "b007",
+      "title": "JavaScript 高级程序设计",
+      "author": "Matt Frisbie",
+      "tags": [
+        "编程"
+      ]
+    },
+    {
+      "id": "b008",
+      "title": "草房子",
+      "author": "曹文轩",
+      "tags": [
+        "童书"
+      ]
+    },
+    {
+      "id": "b009",
+      "title": "人类简史",
+      "author": "尤瓦尔·赫拉利",
+      "tags": [
+        "历史"
+      ]
+    },
+    {
+      "id": "b010",
+      "title": "额尔古纳河右岸",
+      "author": "迟子建",
+      "tags": [
+        "小说"
+      ]
+    },
+    {
+      "id": "b011",
+      "title": "万物有灵",
+      "author": "张海龙",
+      "tags": [
+        "自然"
+      ]
+    },
+    {
+      "id": "b012",
+      "title": "家常菜 300 例",
+      "author": "社区厨房",
+      "tags": [
+        "生活"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": "m01",
+      "name": "阿杰"
+    },
+    {
+      "id": "m02",
+      "name": "小雨"
+    },
+    {
+      "id": "m03",
+      "name": "王阿姨"
+    },
+    {
+      "id": "m04",
+      "name": "陈老师"
+    },
+    {
+      "id": "m05",
+      "name": "豆豆妈"
+    },
+    {
+      "id": "m06",
+      "name": "老周"
+    }
+  ],
+  "loans": [
+    {
+      "id": "l0001",
+      "bookId": "b001",
+      "memberId": "m05",
+      "lentOn": "2026-10-03",
+      "dueOn": "2026-10-17",
+      "returnedOn": "2026-10-16",
+      "renewals": 0
+    },
+    {
+      "id": "l0002",
+      "bookId": "b003",
+      "memberId": "m01",
+      "lentOn": "2026-10-08",
+      "dueOn": "2026-10-22",
+      "returnedOn": "2026-10-25",
+      "renewals": 0
+    },
+    {
+      "id": "l0003",
+      "bookId": "b004",
+      "memberId": "m03",
+      "lentOn": "2026-10-12",
+      "dueOn": "2026-11-09",
+      "returnedOn": "2026-11-08",
+      "renewals": 1
+    },
+    {
+      "id": "l0004",
+      "bookId": "b005",
+      "memberId": "m05",
+      "lentOn": "2026-10-20",
+      "dueOn": "2026-11-03",
+      "returnedOn": null,
+      "renewals": 0
+    },
+    {
+      "id": "l0005",
+      "bookId": "b006",
+      "memberId": "m04",
+      "lentOn": "2026-10-25",
+      "dueOn": "2026-12-06",
+      "returnedOn": null,
+      "renewals": 2
+    },
+    {
+      "id": "l0006",
+      "bookId": "b002",
+      "memberId": "m03",
+      "lentOn": "2026-11-02",
+      "dueOn": "2026-11-16",
+      "returnedOn": "2026-11-15",
+      "renewals": 0
+    },
+    {
+      "id": "l0007",
+      "bookId": "b008",
+      "memberId": "m02",
+      "lentOn": "2026-11-05",
+      "dueOn": "2026-11-19",
+      "returnedOn": null,
+      "renewals": 0
+    },
+    {
+      "id": "l0008",
+      "bookId": "b003",
+      "memberId": "m06",
+      "lentOn": "2026-11-06",
+      "dueOn": "2026-11-20",
+      "returnedOn": "2026-11-20",
+      "renewals": 0
+    },
+    {
+      "id": "l0009",
+      "bookId": "b009",
+      "memberId": "m06",
+      "lentOn": "2026-11-10",
+      "dueOn": "2026-11-24",
+      "returnedOn": null,
+      "renewals": 0
+    },
+    {
+      "id": "l0010",
+      "bookId": "b001",
+      "memberId": "m02",
+      "lentOn": "2026-11-18",
+      "dueOn": "2026-12-02",
+      "returnedOn": null,
+      "renewals": 0
+    },
+    {
+      "id": "l0011",
+      "bookId": "b012",
+      "memberId": "m03",
+      "lentOn": "2026-11-20",
+      "dueOn": "2026-12-04",
+      "returnedOn": null,
+      "renewals": 0
+    },
+    {
+      "id": "l0012",
+      "bookId": "b010",
+      "memberId": "m01",
+      "lentOn": "2026-07-01",
+      "dueOn": "2026-07-29",
+      "returnedOn": null,
+      "renewals": 1
+    }
+  ]
+}
