@@ -1,9 +1,12 @@
 #!/usr/bin/env node
 // 椴树图书角的命令行。数据是一个 JSON 文件（默认 data/library.json，格式见 data/sample.json）。
 import { readFileSync, writeFileSync } from 'node:fs';
+import { fromCsv, toCsv } from './src/csv.mjs';
 import { daysBetween, today } from './src/dates.mjs';
 import { fineCents, formatCents } from './src/fines.mjs';
 import { giveBack, lend, renew } from './src/loans.mjs';
+import { report } from './src/report.mjs';
+import { search } from './src/search.mjs';
 
 const [command, file, ...rest] = process.argv.slice(2);
 const flags = {};
@@ -49,6 +52,11 @@ switch (command) {
     try { const loan = renew(library, words[0]); save(library); console.log(`续借好了，${loan.dueOn} 前还（第 ${loan.renewals} 次续借）`); } catch (error) { fail(error.message); }
     break;
   }
+  case 'search': {
+    const library = load();
+    for (const book of search(library.books, words.join(' '))) console.log(`${book.id}  ${book.title}  ${book.author}`);
+    break;
+  }
   case 'overdue': {
     const library = load();
     const late = library.loans.filter(loan => !loan.returnedOn && daysBetween(loan.dueOn, on) > 0)
@@ -59,6 +67,27 @@ switch (command) {
     }
     break;
   }
+  case 'report': {
+    const result = report(load(), on);
+    console.log(`# ${on} 的报表\n\n## 读者\n`);
+    for (const row of result.members) console.log(`- ${row.name}：借着 ${row.onLoan} 本，逾期 ${row.overdue} 本，罚款 ${formatCents(row.fineCents)}`);
+    console.log('\n## 借得最多的书\n');
+    for (const row of result.books.slice(0, 10)) console.log(`- ${row.title}：${row.timesLent} 次`);
+    break;
+  }
+  case 'import': {
+    const library = load();
+    const incoming = fromCsv(readFileSync(words[0], 'utf8'));
+    const known = new Set(library.books.map(book => book.id));
+    const added = incoming.filter(book => book.id && !known.has(book.id));
+    library.books.push(...added);
+    save(library);
+    console.log(`导入了 ${added.length} 本`);
+    break;
+  }
+  case 'export':
+    process.stdout.write(toCsv(load().books));
+    break;
   default:
     fail('不认识的命令：' + command);
 }

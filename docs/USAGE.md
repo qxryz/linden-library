@@ -13,3 +13,5 @@
 | `node cli.mjs report <库> [--on 日期]` | 月底报表 |
 | `node cli.mjs import <库> <书单.csv>` | 从 CSV 导入书单（id 已有的跳过） |
 | `node cli.mjs export <库>` | 把书单导出成 CSV |
+
+CSV 的列是 `id,title,author,tags`，标签之间用分号。
