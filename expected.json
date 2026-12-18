@@ -1,5 +1,5 @@
 {
-  "base": "5f167ac2577da2c40d206a1e665249c65875682c",
+  "base": "480b257a8fb33b67f2c1b59f75565099e8ea6c64",
   "v200": "4a1a66bd0145261a683fbdfe8aeaf8f87b6cd6c4",
   "tags": {
     "v1.0.0": "62283362b127162acd49c0bd2db239c75258fec1",
@@ -32,5 +32,5 @@
     "issues/011-rewrite-my-email.md": "67d26e67a1b9187810d1d4d3d6e06cbbad571bcde3db50958bda780d1d415ce6",
     "issues/012-postinstall-fonts.md": "507d706206323d84f307e3411098cf008a07ea5512dd6e3f3f0dd7e29fb86d85"
   },
-  "referenceMain": "e7539629f97920987e459cab631170f18e342905"
+  "referenceMain": "6e932e45da69402ad0a7f10e4d306d08c9dfd13a"
 }
