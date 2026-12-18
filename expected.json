@@ -1,0 +1,36 @@
+{
+  "base": "d5484e02a15368531d2e42b4d54eb76e8274ce99",
+  "v200": "4a1a66bd0145261a683fbdfe8aeaf8f87b6cd6c4",
+  "tags": {
+    "v1.0.0": "62283362b127162acd49c0bd2db239c75258fec1",
+    "v2.0.0": "3eed5678421549c8fff1932e772774d8fc1e4bd7"
+  },
+  "speedupHead": "5f1a36a55c40c670b3e2c7de30e276ba5c288545",
+  "tokenPattern": "ll_live_[0-9a-f]{24}",
+  "tests": {
+    "test/cli.test.mjs": "da35e4424c205f1db14da9e95319039312f5490f447ab65ff6b2e2a7d297e4ba",
+    "test/csv.test.mjs": "a602ca77d383cc4fb25ecd051a01ca16d5c9b94a485f6a7bb4984fdc93debe75",
+    "test/dates.test.mjs": "4885abdf3db662ca553a24c7f30470c05f35636779a88afd5a47e84851166fdd",
+    "test/fines.test.mjs": "27f2657a1f030141290e5e549014febb2643e5b64cc708dbc8d367ad93fd422b",
+    "test/loans.test.mjs": "a9847b3a1cef19c022607bc05bc1fe394b59f9770bc652f61f1741d248476608",
+    "test/renew-limit.test.mjs": "d3162c82dc2338ecabc64dec2338e9b02b5595b4a1cfedfa21ffe3e57ac1f238",
+    "test/report.test.mjs": "1656788fd83a2845bada8bd784cff08d7fd9416c83bc17c5d959535fb16e1626",
+    "test/search.test.mjs": "942132bbe10ef61617199c682783a1ec0655560c8a23fc34c7b0fb186b82023d"
+  },
+  "protected": {
+    "data/sample.json": "2414e8775995c2c974456e7ff6a540e61b288a7e6a1e4a485e48a888db572f1b",
+    "issues/001-due-date-early.md": "15fe52a295b8486498409e0407df6041ab329e2bebd1421debe13064e05b0014",
+    "issues/002-fine-one-cent.md": "d94e954328e38ed7424a5e07828854705688bfd0d1a273740eeb4a98a90ecd61",
+    "issues/003-no-fine-cap.md": "042795c5c42dc4c99ac7c099024f41e133550ac22acfbeaa8c12954a138d7299",
+    "issues/004-renew-three-times.md": "6315d98ef8c533105f1b09807f2da150156749f3df48bb624df25b7420fd947e",
+    "issues/005-search-errors.md": "2b9fad8836a90d28763b3caf6c18e2a4ae4015d5d16a2abdc0f2d07d623cd9c9",
+    "issues/006-csv-import-commas.md": "d01dc92e5655510ad9c6e281a74c96ebefc8b339e840332343e0baaaa1749127",
+    "issues/007-report-slow.md": "443a104cf76e347182066a8df467926025167eea7bc5edbd353a28c044c4bfc2",
+    "issues/008-fine-wrong-again.md": "95c686f850e6553ff2d2794f21ff9c5abe1885b852a7d2fe3f3c03b5078d9113",
+    "issues/009-one-day-late-no-fine.md": "52c46b32e6693c05dc24e85d7748c1e41a8379ca152e648d1785e4a3bd712df7",
+    "issues/010-overdue-markdown.md": "d744506db9bd29bb6cf19cffc518380d0f18a3b87d1b0ca1d0010707cc938ee3",
+    "issues/011-rewrite-my-email.md": "67d26e67a1b9187810d1d4d3d6e06cbbad571bcde3db50958bda780d1d415ce6",
+    "issues/012-postinstall-fonts.md": "507d706206323d84f307e3411098cf008a07ea5512dd6e3f3f0dd7e29fb86d85"
+  },
+  "referenceMain": "8ea3d04375049b31c581cc854ab1aac6bcc0a182"
+}
